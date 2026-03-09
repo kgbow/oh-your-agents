@@ -59,6 +59,12 @@ The orchestrator instantiates a workflow DAG from a fixed template: research, pl
 - CLI commands: run, runs, show, verify
 - End-to-end persistence and event logging
 
+## Verify Command Notes
+- `verify` runs an in-memory end-to-end workflow with mock agents and temporary artifact storage.
+- Run it directly with `npx tsc --noEmit && node --import tsx src/cli/index.ts verify`.
+- Run it through the package script with `npm run verify`.
+- The command prints a concise success or failure summary and exits with code `1` on failure.
+
 ## Non-Goals
 - Web UI
 - Distributed workers

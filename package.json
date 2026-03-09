@@ -1,0 +1,16 @@
+{
+  "name": "agent-orchestration-tool",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.8.2"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit",
+    "verify": "tsc --noEmit && node --import tsx src/cli/index.ts verify"
+  }
+}
